@@ -21,4 +21,7 @@ npm install css-loader style-loader --save-dev
 ### html-webpack-plugin설치
 npm install html-webpack-plugin --save-dev
 
+### mysql2 설치
+npm install --save mysql2
+
 
